@@ -1,0 +1,29 @@
+{
+    "name": "Voxelheim.ArtDirection.Editor",
+    "rootNamespace": "Voxelheim.ArtDirection.EditorTools",
+    "references": [
+        "Voxelheim.ArtDirection",
+        "Voxelheim.Core",
+        "Voxelheim.Combat",
+        "Voxelheim.Player",
+        "Voxelheim.Player.Editor",
+        "Voxelheim.Enemies",
+        "Voxelheim.Progression",
+        "Unity.AI.Navigation",
+        "Unity.InputSystem",
+        "UnityEngine.UI",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

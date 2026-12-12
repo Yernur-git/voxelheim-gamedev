@@ -1,0 +1,30 @@
+{
+    "name": "Voxelheim.ArtDirection.PlayModeTests",
+    "rootNamespace": "Voxelheim.ArtDirection.PlayModeTests",
+    "references": [
+        "Voxelheim.Core",
+        "Voxelheim.Combat",
+        "Voxelheim.Player",
+        "Voxelheim.Enemies",
+        "Voxelheim.ArtDirection",
+        "Unity.InputSystem",
+        "UnityEngine.UI",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

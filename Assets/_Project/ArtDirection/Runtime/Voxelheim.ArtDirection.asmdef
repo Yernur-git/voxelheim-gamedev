@@ -1,0 +1,23 @@
+{
+    "name": "Voxelheim.ArtDirection",
+    "rootNamespace": "Voxelheim.ArtDirection",
+    "references": [
+        "Voxelheim.Core",
+        "Voxelheim.Combat",
+        "Voxelheim.Player",
+        "Voxelheim.Enemies",
+        "Voxelheim.Audio",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
