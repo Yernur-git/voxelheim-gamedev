@@ -1,0 +1,8 @@
+{"entries":[
+{"key":"race.human.name","en":"Human","ru":"Человек","kk":"Адам"},
+{"key":"race.human.desc","en":"Balanced in body and mind: standard health, mana and damage with any weapon or spell.","ru":"Сбалансированы телом и разумом: обычные здоровье, мана и урон любым оружием и магией.","kk":"Тәні мен ақылы теңгерімді: кез келген қарумен және сиқырмен қалыпты денсаулық, мана және зақым."},
+{"key":"race.elf.name","en":"Elf","ru":"Эльф","kk":"Эльф"},
+{"key":"race.elf.desc","en":"Swift and gifted in magic: more mana, +20% magic damage, but -20% physical damage and less health.","ru":"Быстрые и одарённые в магии: больше маны, +20% магического урона, но −20% физического урона и меньше здоровья.","kk":"Жылдам әрі сиқырға дарынды: манасы көп, сиқыр зақымы +20%, бірақ физикалық зақымы −20% және денсаулығы аз."},
+{"key":"race.orc.name","en":"Orc","ru":"Орк","kk":"Орк"},
+{"key":"race.orc.desc","en":"Tough and strong: more health, +20% physical damage, but -20% magic damage and less mana.","ru":"Выносливые и сильные: больше здоровья, +20% физического урона, но −20% магического урона и меньше маны.","kk":"Төзімді әрі күшті: денсаулығы көп, физикалық зақымы +20%, бірақ сиқыр зақымы −20% және манасы аз."}
+]}

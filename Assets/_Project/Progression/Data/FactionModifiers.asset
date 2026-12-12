@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a7d31de8de821944a40db3ed2faa9db, type: 3}
+  m_Name: FactionModifiers
+  m_EditorClassIdentifier: Voxelheim.Progression::Voxelheim.Progression.FactionModifierTable
+  modifiers:
+  - factionId: faction.iron_order
+    defenseMultiplier: 1.15
+    damageMultiplier: 1
+  - factionId: faction.wildborn
+    defenseMultiplier: 1
+    damageMultiplier: 1.15
