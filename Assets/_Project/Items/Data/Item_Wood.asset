@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd1a019fe91a1444fbb3102b92ae5e20, type: 3}
+  m_Name: Item_Wood
+  m_EditorClassIdentifier: Voxelheim.Items::Voxelheim.Items.ItemDefinition
+  id: item.wood
+  category: 0
+  maxStack: 50
+  buyPrice: 0
+  sellPrice: 2
+  nameKey: 
+  descriptionKey: 
+  defaultName: Wood
+  icon: {fileID: 21300000, guid: a79c6d3d2a6b1cc4daa4398bbb3e5a3c, type: 3}
+  baseDamage: 0
+  damageType: 0
+  range: 0
+  cooldown: 0
+  restoreHealth: 0
+  restoreMana: 0
