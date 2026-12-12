@@ -1,0 +1,688 @@
+{
+ "entries": [
+  {
+   "key": "npc.elder.name",
+   "en": "Elder",
+   "ru": "Старейшина",
+   "kk": "Ақсақал"
+  },
+  {
+   "key": "npc.elder.desc",
+   "en": "The village elder. Gives the main quest.",
+   "ru": "Старейшина деревни. Даёт главное задание.",
+   "kk": "Ауыл ақсақалы. Негізгі тапсырманы береді."
+  },
+  {
+   "key": "npc.blacksmith.name",
+   "en": "Blacksmith",
+   "ru": "Кузнец",
+   "kk": "Ұста"
+  },
+  {
+   "key": "npc.blacksmith.desc",
+   "en": "Sells weapons and buys resources.",
+   "ru": "Продаёт оружие и покупает ресурсы.",
+   "kk": "Қару сатады, ресурстарды сатып алады."
+  },
+  {
+   "key": "quest.main_village_threat.name",
+   "en": "Threat to the Village",
+   "ru": "Угроза деревне",
+   "kk": "Ауылға төнген қауіп"
+  },
+  {
+   "key": "quest.main_village_threat.desc",
+   "en": "Creatures from the old ruins raid the village. Help the elder prepare its defence.",
+   "ru": "Существа из древних руин нападают на деревню. Помогите старейшине подготовить оборону.",
+   "kk": "Ежелгі қирандылардан шыққан жаратылыстар ауылға шабуыл жасап жүр. Ақсақалға қорғанысты дайындауға көмектесіңіз."
+  },
+  {
+   "key": "quest.main_village_threat.obj.talk_elder",
+   "en": "Talk to the elder",
+   "ru": "Поговорите со старейшиной",
+   "kk": "Ақсақалмен сөйлесіңіз"
+  },
+  {
+   "key": "quest.main_village_threat.obj.gather_wood",
+   "en": "Gather wood",
+   "ru": "Соберите древесину",
+   "kk": "Ағаш жинаңыз"
+  },
+  {
+   "key": "quest.main_village_threat.obj.defeat_goblins",
+   "en": "Defeat goblin raiders",
+   "ru": "Победите гоблинов-налётчиков",
+   "kk": "Гоблин шапқыншыларын жеңіңіз"
+  },
+  {
+   "key": "quest.main_village_threat.obj.return_elder",
+   "en": "Return to the elder",
+   "ru": "Вернитесь к старейшине",
+   "kk": "Ақсақалға оралыңыз"
+  },
+  {
+   "key": "quest.main_village_threat.obj.choose_faction",
+   "en": "Choose a faction",
+   "ru": "Выберите фракцию",
+   "kk": "Фракцияны таңдаңыз"
+  },
+  {
+   "key": "quest.main_ruins.name",
+   "en": "Into the Ruins",
+   "ru": "В руины",
+   "kk": "Қирандыларға"
+  },
+  {
+   "key": "quest.main_ruins.desc",
+   "en": "Clear the three floors of the ancient ruins and defeat the Ruins Guardian.",
+   "ru": "Зачистите три этажа древних руин и победите Стража руин.",
+   "kk": "Ежелгі қирандылардың үш қабатын тазартып, Қираңды күзетшісін жеңіңіз."
+  },
+  {
+   "key": "quest.main_ruins.obj.clear_ruins_1",
+   "en": "Clear the ruins, floor 1",
+   "ru": "Зачистите руины, этаж 1",
+   "kk": "Қирандылардың 1-қабатын тазартыңыз"
+  },
+  {
+   "key": "floor.ruins_1.name",
+   "en": "Ruins I — Flooded Halls",
+   "ru": "Руины I — Затопленные залы",
+   "kk": "Қираңды I — Су басқан залдар"
+  },
+  {
+   "key": "quest.main_ruins.obj.clear_ruins_2",
+   "en": "Clear the ruins, floor 2",
+   "ru": "Зачистите руины, этаж 2",
+   "kk": "Қирандылардың 2-қабатын тазартыңыз"
+  },
+  {
+   "key": "floor.ruins_2.name",
+   "en": "Ruins II — Warchief's Den",
+   "ru": "Руины II — Логово вождя",
+   "kk": "Қираңды II — Көсемнің ұясы"
+  },
+  {
+   "key": "quest.main_ruins.obj.clear_ruins_3",
+   "en": "Clear the ruins, floor 3",
+   "ru": "Зачистите руины, этаж 3",
+   "kk": "Қирандылардың 3-қабатын тазартыңыз"
+  },
+  {
+   "key": "floor.ruins_3.name",
+   "en": "Ruins III — Guardian's Vault",
+   "ru": "Руины III — Склеп стража",
+   "kk": "Қираңды III — Күзетші қоймасы"
+  },
+  {
+   "key": "faction.iron_order.name",
+   "en": "Iron Order",
+   "ru": "Железный орден",
+   "kk": "Темір орден"
+  },
+  {
+   "key": "faction.iron_order.desc",
+   "en": "Knights of the village wall. +15% defence. Quest reward: Knight's Blade.",
+   "ru": "Рыцари деревенской стены. +15% к защите. Награда за задание: Рыцарский клинок.",
+   "kk": "Ауыл қабырғасының сері-рыцарлары. Қорғанысқа +15%. Тапсырма сыйы: Сері семсері."
+  },
+  {
+   "key": "faction.wildborn.name",
+   "en": "Wildborn",
+   "ru": "Дикорождённые",
+   "kk": "Жабайы ұрпақ"
+  },
+  {
+   "key": "faction.wildborn.desc",
+   "en": "Rangers of the forest. +15% damage. Quest reward: Hunter's Axe.",
+   "ru": "Лесные следопыты. +15% к урону. Награда за задание: Топор охотника.",
+   "kk": "Орман іздеушілері. Шабуылға +15%. Тапсырма сыйы: Аңшы балтасы."
+  },
+  {
+   "key": "spawn.village_start.name",
+   "en": "Village",
+   "ru": "Деревня",
+   "kk": "Ауыл"
+  },
+  {
+   "key": "checkpoint.ruins_entrance.name",
+   "en": "Ruins Entrance",
+   "ru": "Вход в руины",
+   "kk": "Қирандыларға кіреберіс"
+  },
+  {
+   "key": "npc.elder.line.greet",
+   "en": "Welcome, traveller.",
+   "ru": "Добро пожаловать, путник.",
+   "kk": "Қош келдің, жолаушы."
+  },
+  {
+   "key": "npc.elder.line.quest_start",
+   "en": "Goblins raid us from the forest. Bring 3 wood for the palisade and drive off 3 raiders.",
+   "ru": "Гоблины нападают из леса. Принеси 3 бревна для частокола и прогони 3 налётчиков.",
+   "kk": "Гоблиндер орманнан шабуыл жасайды. Шарбаққа 3 ағаш әкел де, 3 шапқыншыны қуып жібер."
+  },
+  {
+   "key": "npc.elder.line.in_progress",
+   "en": "We still need wood and a safe forest edge.",
+   "ru": "Нам всё ещё нужны брёвна и безопасная опушка.",
+   "kk": "Бізге әлі де ағаш пен қауіпсіз орман шеті керек."
+  },
+  {
+   "key": "npc.elder.line.choose_faction",
+   "en": "Well done. Now choose whom you will stand with.",
+   "ru": "Отлично. Теперь выбери, на чьей ты стороне.",
+   "kk": "Жарайсың. Енді кімнің жағында болатыныңды таңда."
+  },
+  {
+   "key": "npc.elder.line.faction_chosen",
+   "en": "Your path is chosen:",
+   "ru": "Твой путь выбран:",
+   "kk": "Жолың таңдалды:"
+  },
+  {
+   "key": "npc.elder.line.go_ruins",
+   "en": "The ruins are open. Find the source of the threat.",
+   "ru": "Руины открыты. Найди источник угрозы.",
+   "kk": "Қирандылар ашық. Қауіптің көзін тап."
+  },
+  {
+   "key": "npc.elder.line.victory",
+   "en": "The guardian has fallen. The village is safe!",
+   "ru": "Страж повержен. Деревня в безопасности!",
+   "kk": "Күзетші жеңілді. Ауыл қауіпсіз!"
+  },
+  {
+   "key": "npc.blacksmith.line.greet",
+   "en": "Need a blade? Bring me ore and coin.",
+   "ru": "Нужен клинок? Неси руду и монеты.",
+   "kk": "Қылыш керек пе? Маған кен мен тиын әкел."
+  },
+  {
+   "key": "ui.world.prompt.talk",
+   "en": "Talk",
+   "ru": "Поговорить",
+   "kk": "Сөйлесу"
+  },
+  {
+   "key": "ui.world.prompt.gather_wood",
+   "en": "Chop wood",
+   "ru": "Рубить дерево",
+   "kk": "Ағаш шабу"
+  },
+  {
+   "key": "ui.world.prompt.gather_stone",
+   "en": "Mine stone",
+   "ru": "Добыть камень",
+   "kk": "Тас қазу"
+  },
+  {
+   "key": "ui.world.prompt.gather_iron",
+   "en": "Mine iron ore",
+   "ru": "Добыть железную руду",
+   "kk": "Темір кенін қазу"
+  },
+  {
+   "key": "ui.world.prompt.enter_ruins",
+   "en": "Enter the ruins",
+   "ru": "Войти в руины",
+   "kk": "Қирандыларға кіру"
+  },
+  {
+   "key": "ui.world.prompt.sealed",
+   "en": "The ruins are sealed",
+   "ru": "Руины запечатаны",
+   "kk": "Қирандылар жабық"
+  },
+  {
+   "key": "ui.world.res.wood",
+   "en": "Wood",
+   "ru": "Дерево",
+   "kk": "Ағаш"
+  },
+  {
+   "key": "ui.world.res.stone",
+   "en": "Stone",
+   "ru": "Камень",
+   "kk": "Тас"
+  },
+  {
+   "key": "ui.world.res.iron_ore",
+   "en": "Iron ore",
+   "ru": "Железная руда",
+   "kk": "Темір кені"
+  },
+  {
+   "key": "ui.world.feedback.inventory_full",
+   "en": "Inventory is full!",
+   "ru": "Инвентарь полон!",
+   "kk": "Қоржын толы!"
+  },
+  {
+   "key": "ui.world.feedback.regrowing",
+   "en": "Depleted — it will grow back soon.",
+   "ru": "Истощено — скоро восстановится.",
+   "kk": "Таусылды — жақында қайта өседі."
+  },
+  {
+   "key": "ui.world.feedback.ruins_sealed",
+   "en": "The ruins are sealed. Scout Tamsin guards the gate.",
+   "ru": "Руины запечатаны. Ворота сторожит разведчица Тамсин.",
+   "kk": "Қирандылар жабық. Қақпаны барлаушы Тамсин күзетеді."
+  },
+  {
+   "key": "ui.world.feedback.floor_not_ready",
+   "en": "The way down is blocked for now.",
+   "ru": "Путь вниз пока закрыт.",
+   "kk": "Төменге жол әзірге жабық."
+  },
+  {
+   "key": "npc.captain.name",
+   "en": "Captain Aldric",
+   "ru": "Капитан Алдрик",
+   "kk": "Капитан Алдрик"
+  },
+  {
+   "key": "npc.captain.desc",
+   "en": "Leader of the Iron Order. Gives the Iron Order's quest.",
+   "ru": "Командир Железного ордена. Даёт задание ордена.",
+   "kk": "Темір орденінің басшысы. Орден тапсырмасын береді."
+  },
+  {
+   "key": "npc.ranger.name",
+   "en": "Sylva",
+   "ru": "Сильва",
+   "kk": "Сильва"
+  },
+  {
+   "key": "npc.ranger.desc",
+   "en": "Leader of the Wildborn rangers. Gives the Wildborn quest.",
+   "ru": "Предводительница следопытов Дикорождённых. Даёт задание Дикорождённых.",
+   "kk": "Жабайы ұрпақ іздеушілерінің жетекшісі. Жабайы ұрпақ тапсырмасын береді."
+  },
+  {
+   "key": "npc.scout.name",
+   "en": "Scout Tamsin",
+   "ru": "Разведчица Тамсин",
+   "kk": "Барлаушы Тамсин"
+  },
+  {
+   "key": "npc.scout.desc",
+   "en": "Watches the ruins gate. Opens the way into the ruins.",
+   "ru": "Сторожит ворота руин. Открывает путь в руины.",
+   "kk": "Қираңды қақпасын күзетеді. Қирандыға жол ашады."
+  },
+  {
+   "key": "ui.world.dialogue.you",
+   "en": "You",
+   "ru": "Вы",
+   "kk": "Сіз"
+  },
+  {
+   "key": "npc.elder.line.quest_start.1",
+   "en": "Thank the stars, a fighter! Goblin raiders strike from the forest edge every night.",
+   "ru": "Хвала звёздам, воин! Гоблины-налётчики нападают с опушки леса каждую ночь.",
+   "kk": "Жұлдыздарға шүкір, жауынгер келді! Гоблин шабуылшылары түн сайын орман шетінен шабады."
+  },
+  {
+   "key": "npc.elder.line.quest_start.2",
+   "en": "Our palisade is rotten. Bring me 3 wood and drive off 3 raiders.",
+   "ru": "Наш частокол прогнил. Принесите 3 древесины и прогоните 3 налётчиков.",
+   "kk": "Шарбағымыз шіріп қалды. 3 ағаш әкеліп, 3 шабуылшыны қуып жіберіңіз."
+  },
+  {
+   "key": "npc.elder.line.quest_start.3",
+   "en": "I'll take care of it.",
+   "ru": "Я этим займусь.",
+   "kk": "Мен бұны өз мойныма аламын."
+  },
+  {
+   "key": "npc.elder.line.quest_start.4",
+   "en": "The forest edge lies north-west of the village. Come back to me when it's done.",
+   "ru": "Опушка леса к северо-западу от деревни. Возвращайтесь, когда закончите.",
+   "kk": "Орман шеті ауылдың солтүстік-батысында. Біткен соң маған оралыңыз."
+  },
+  {
+   "key": "npc.elder.line.choose_faction.1",
+   "en": "You saved the village tonight. But the raids come from the Hollow Ruins in the north.",
+   "ru": "Сегодня вы спасли деревню. Но набеги идут из Пустых руин на севере.",
+   "kk": "Бүгін ауылды құтқардыңыз. Бірақ шабуылдар солтүстіктегі Қуыс қирандылардан келеді."
+  },
+  {
+   "key": "npc.elder.line.choose_faction.2",
+   "en": "Captain Aldric of the Iron Order guards our walls. His knights trust steel and armour.",
+   "ru": "Капитан Алдрик из Железного ордена охраняет наши стены. Его рыцари верят в сталь и броню.",
+   "kk": "Темір орденінен капитан Алдрик қабырғаларымызды күзетеді. Оның сері-рыцарлары болат пен сауытқа сенеді."
+  },
+  {
+   "key": "npc.elder.line.choose_faction.3",
+   "en": "Sylva of the Wildborn hunts in the forest. Her rangers strike fast and hard.",
+   "ru": "Сильва из Дикорождённых охотится в лесу. Её следопыты бьют быстро и сильно.",
+   "kk": "Жабайы ұрпақтан Сильва орманда аң аулайды. Оның іздеушілері жылдам әрі қатты соғады."
+  },
+  {
+   "key": "npc.elder.line.choose_faction.4",
+   "en": "Choose whom you will stand with. The choice cannot be undone.",
+   "ru": "Выберите, на чьей вы стороне. Этот выбор нельзя изменить.",
+   "kk": "Кімнің жағында болатыныңызды таңдаңыз. Бұл таңдауды өзгерту мүмкін емес."
+  },
+  {
+   "key": "npc.elder.line.victory.1",
+   "en": "The Guardian has fallen and the ruins are silent. The village is safe!",
+   "ru": "Страж повержен, руины затихли. Деревня в безопасности!",
+   "kk": "Күзетші құлады, қирандылар тынышталды. Ауыл қауіпсіз!"
+  },
+  {
+   "key": "npc.elder.line.victory.2",
+   "en": "It was a hard road, but it is over.",
+   "ru": "Путь был тяжёлым, но всё позади.",
+   "kk": "Жол ауыр болды, бірақ бәрі артта қалды."
+  },
+  {
+   "key": "npc.elder.line.victory.3",
+   "en": "Your name will be sung at every fire. Thank you, hero.",
+   "ru": "Ваше имя будут воспевать у каждого костра. Спасибо, герой.",
+   "kk": "Есіміңіз әр алау басында жырланады. Рақмет, батыр."
+  },
+  {
+   "key": "npc.elder.line.see_captain",
+   "en": "Captain Aldric waits for you at the Iron Order camp, east of the square.",
+   "ru": "Капитан Алдрик ждёт вас в лагере Железного ордена, к востоку от площади.",
+   "kk": "Капитан Алдрик сізді алаңның шығысындағы Темір орден лагерінде күтіп тұр."
+  },
+  {
+   "key": "npc.elder.line.see_ranger",
+   "en": "Sylva waits for you at the hunters' camp, west of the village.",
+   "ru": "Сильва ждёт вас в лагере охотников, к западу от деревни.",
+   "kk": "Сильва сізді ауылдың батысындағы аңшылар лагерінде күтіп тұр."
+  },
+  {
+   "key": "npc.elder.line.see_scout",
+   "en": "Scout Tamsin watches the ruins gate in the north. Speak with her.",
+   "ru": "Разведчица Тамсин сторожит ворота руин на севере. Поговорите с ней.",
+   "kk": "Барлаушы Тамсин солтүстіктегі қираңды қақпасын күзетеді. Онымен сөйлесіңіз."
+  },
+  {
+   "key": "npc.captain.line.greet",
+   "en": "The Iron Order holds the wall. Speak with the elder first, stranger.",
+   "ru": "Железный орден держит стену. Сначала поговорите со старейшиной, путник.",
+   "kk": "Темір орден қабырғаны ұстап тұр. Алдымен ақсақалмен сөйлесіңіз, жолаушы."
+  },
+  {
+   "key": "npc.captain.line.other_faction",
+   "en": "You walk with the Wildborn. Still, the Order wishes you luck.",
+   "ru": "Вы идёте с Дикорождёнными. И всё же орден желает вам удачи.",
+   "kk": "Сіз Жабайы ұрпақпен біргесіз. Сонда да орден сізге сәттілік тілейді."
+  },
+  {
+   "key": "npc.captain.line.quest_start.1",
+   "en": "So you stand with the Order. Good. Steel wins wars.",
+   "ru": "Значит, вы с орденом. Хорошо. Войны выигрывает сталь.",
+   "kk": "Демек, сіз орденмен біргесіз. Жақсы. Соғысты болат жеңеді."
+  },
+  {
+   "key": "npc.captain.line.quest_start.2",
+   "en": "Bring me 3 iron ore and 2 stone from the eastern hills, and we'll forge you a proper blade.",
+   "ru": "Принесите 3 железной руды и 2 камня с восточных холмов, и мы выкуем вам настоящий клинок.",
+   "kk": "Шығыс төбелерден 3 темір кені мен 2 тас әкеліңіз, біз сізге нағыз семсер соғамыз."
+  },
+  {
+   "key": "npc.captain.line.quest_start.3",
+   "en": "Ore and stone. Consider it done.",
+   "ru": "Руда и камень. Считайте, что уже сделано.",
+   "kk": "Кен мен тас. Орындалды деп есептеңіз."
+  },
+  {
+   "key": "npc.captain.line.quest_start.4",
+   "en": "Come back when you have them, recruit.",
+   "ru": "Возвращайтесь, когда соберёте, новобранец.",
+   "kk": "Жинаған соң оралыңыз, жаңа сарбаз."
+  },
+  {
+   "key": "npc.captain.line.in_progress",
+   "en": "I still need 3 iron ore and 2 stone, recruit.",
+   "ru": "Мне всё ещё нужны 3 железной руды и 2 камня, новобранец.",
+   "kk": "Маған әлі де 3 темір кені мен 2 тас керек, жаңа сарбаз."
+  },
+  {
+   "key": "npc.captain.line.reward.1",
+   "en": "Fine ore. Take this Knight's Blade — it was forged for the Order's best.",
+   "ru": "Отличная руда. Возьмите Рыцарский клинок — он выкован для лучших в ордене.",
+   "kk": "Тамаша кен. Мына Сері семсерін алыңыз — ол орденнің ең үздіктеріне арналған."
+  },
+  {
+   "key": "npc.captain.line.reward.2",
+   "en": "Now go to Scout Tamsin at the ruins gate. She knows the way in.",
+   "ru": "Теперь идите к разведчице Тамсин у ворот руин. Она знает путь внутрь.",
+   "kk": "Енді қираңды қақпасындағы барлаушы Тамсинге барыңыз. Ол ішке жолды біледі."
+  },
+  {
+   "key": "npc.captain.line.after",
+   "en": "Tamsin waits at the ruins gate. Steel and courage!",
+   "ru": "Тамсин ждёт у ворот руин. Сталь и отвага!",
+   "kk": "Тамсин қираңды қақпасында күтіп тұр. Болат пен ерлік!"
+  },
+  {
+   "key": "npc.captain.line.victory",
+   "en": "The Order salutes you, champion.",
+   "ru": "Орден приветствует вас, чемпион.",
+   "kk": "Орден сізге құрмет көрсетеді, чемпион."
+  },
+  {
+   "key": "npc.ranger.line.greet",
+   "en": "The forest whispers about you. Speak with the elder first.",
+   "ru": "Лес шепчет о вас. Сначала поговорите со старейшиной.",
+   "kk": "Орман сіз туралы сыбырлайды. Алдымен ақсақалмен сөйлесіңіз."
+  },
+  {
+   "key": "npc.ranger.line.other_faction",
+   "en": "The Order's steel is heavy. Still, good hunting.",
+   "ru": "Сталь ордена тяжела. И всё же удачной охоты.",
+   "kk": "Орденнің болаты ауыр. Сонда да аң аулауыңыз сәтті болсын."
+  },
+  {
+   "key": "npc.ranger.line.quest_start.1",
+   "en": "The Wildborn welcome you. The forest gives, and the forest takes.",
+   "ru": "Дикорождённые приветствуют вас. Лес даёт, и лес забирает.",
+   "kk": "Жабайы ұрпақ сізді қарсы алады. Орман береді, орман алады."
+  },
+  {
+   "key": "npc.ranger.line.quest_start.2",
+   "en": "Hunt 3 goblin raiders at the forest edge and bring 2 wood for new bows.",
+   "ru": "Выследите 3 гоблинов-налётчиков на опушке и принесите 2 древесины для новых луков.",
+   "kk": "Орман шетінде 3 гоблин шабуылшысын аулап, жаңа садақтарға 2 ағаш әкеліңіз."
+  },
+  {
+   "key": "npc.ranger.line.quest_start.3",
+   "en": "I'll be back with both.",
+   "ru": "Вернусь и с тем, и с другим.",
+   "kk": "Екеуін де алып ораламын."
+  },
+  {
+   "key": "npc.ranger.line.quest_start.4",
+   "en": "Move quietly. Strike first.",
+   "ru": "Двигайтесь тихо. Бейте первыми.",
+   "kk": "Ақырын жүріңіз. Бірінші соғыңыз."
+  },
+  {
+   "key": "npc.ranger.line.in_progress",
+   "en": "Three raiders and two pieces of wood. The forest is waiting.",
+   "ru": "Три налётчика и две вязанки древесины. Лес ждёт.",
+   "kk": "Үш шабуылшы және екі ағаш. Орман күтіп тұр."
+  },
+  {
+   "key": "npc.ranger.line.reward.1",
+   "en": "Well hunted. This Hunter's Axe is yours now.",
+   "ru": "Хорошая охота. Этот Топор охотника теперь ваш.",
+   "kk": "Жақсы аң ауладыңыз. Мына Аңшы балтасы енді сіздікі."
+  },
+  {
+   "key": "npc.ranger.line.reward.2",
+   "en": "Scout Tamsin watches the ruins gate in the north. Go to her.",
+   "ru": "Разведчица Тамсин сторожит ворота руин на севере. Идите к ней.",
+   "kk": "Барлаушы Тамсин солтүстіктегі қираңды қақпасын күзетеді. Соған барыңыз."
+  },
+  {
+   "key": "npc.ranger.line.after",
+   "en": "Tamsin waits at the ruins gate. Run with the wind.",
+   "ru": "Тамсин ждёт у ворот руин. Бегите вместе с ветром.",
+   "kk": "Тамсин қираңды қақпасында күтіп тұр. Желмен бірге жүгіріңіз."
+  },
+  {
+   "key": "npc.ranger.line.victory",
+   "en": "The forest sings your name, hunter.",
+   "ru": "Лес поёт ваше имя, охотник.",
+   "kk": "Орман сіздің атыңызды жырлайды, аңшы."
+  },
+  {
+   "key": "npc.scout.line.greet",
+   "en": "Nobody enters the ruins without good reason. Prove yourself in the village first.",
+   "ru": "Никто не входит в руины без веской причины. Сначала проявите себя в деревне.",
+   "kk": "Ешкім қирандыға себепсіз кірмейді. Алдымен ауылда өзіңізді көрсетіңіз."
+  },
+  {
+   "key": "npc.scout.line.quest_start.1",
+   "en": "You're the one they sent? Good. Listen closely.",
+   "ru": "Это вас прислали? Хорошо. Слушайте внимательно.",
+   "kk": "Сізді жіберген бе? Жақсы. Мұқият тыңдаңыз."
+  },
+  {
+   "key": "npc.scout.line.quest_start.2",
+   "en": "The ruins have three floors: the flooded halls, the warchief's den and the guardian's vault.",
+   "ru": "В руинах три этажа: затопленные залы, логово вождя и склеп стража.",
+   "kk": "Қирандыда үш қабат бар: су басқан залдар, көсемнің ұясы және күзетшінің қоймасы."
+  },
+  {
+   "key": "npc.scout.line.quest_start.3",
+   "en": "The way down opens only when every guard on a floor falls. Drink potions, don't be proud.",
+   "ru": "Путь вниз откроется, только когда падут все стражи этажа. Пейте зелья, не гордитесь.",
+   "kk": "Қабаттағы барлық күзетші құлағанда ғана төменге жол ашылады. Сусын ішіңіз, тәкаппар болмаңыз."
+  },
+  {
+   "key": "npc.scout.line.quest_start.4",
+   "en": "Open the gate.",
+   "ru": "Открывайте ворота.",
+   "kk": "Қақпаны ашыңыз."
+  },
+  {
+   "key": "npc.scout.line.quest_start.5",
+   "en": "It's open. If you fall, you'll wake up at this camp. Good luck.",
+   "ru": "Открыто. Если падёте, очнётесь у этого лагеря. Удачи.",
+   "kk": "Ашық. Егер құласаңыз, осы лагерьде оянасыз. Сәттілік."
+  },
+  {
+   "key": "npc.scout.line.in_progress",
+   "en": "Clear every floor. The way down opens when all its guards fall.",
+   "ru": "Зачистите каждый этаж. Путь вниз откроется, когда падут все его стражи.",
+   "kk": "Әр қабатты тазартыңыз. Барлық күзетшілері құлағанда төменге жол ашылады."
+  },
+  {
+   "key": "npc.scout.line.victory.1",
+   "en": "You did it! The ruins are quiet at last.",
+   "ru": "У вас получилось! Руины наконец затихли.",
+   "kk": "Сіз мұны істедіңіз! Қирандылар ақыры тынышталды."
+  },
+  {
+   "key": "npc.scout.line.victory.2",
+   "en": "Time to rest.",
+   "ru": "Пора отдохнуть.",
+   "kk": "Демалатын уақыт келді."
+  },
+  {
+   "key": "quest.iron_oath.name",
+   "en": "The Iron Oath",
+   "ru": "Железная клятва",
+   "kk": "Темір ант"
+  },
+  {
+   "key": "quest.iron_oath.desc",
+   "en": "Captain Aldric needs iron ore and stone to forge your blade.",
+   "ru": "Капитану Алдрику нужны железная руда и камень, чтобы выковать вам клинок.",
+   "kk": "Капитан Алдрикке сізге семсер соғу үшін темір кені мен тас керек."
+  },
+  {
+   "key": "quest.iron_oath.obj.talk_captain",
+   "en": "Talk to Captain Aldric",
+   "ru": "Поговорите с капитаном Алдриком",
+   "kk": "Капитан Алдрикпен сөйлесіңіз"
+  },
+  {
+   "key": "quest.iron_oath.obj.gather_iron",
+   "en": "Mine iron ore",
+   "ru": "Добудьте железную руду",
+   "kk": "Темір кенін өндіріңіз"
+  },
+  {
+   "key": "quest.iron_oath.obj.gather_stone",
+   "en": "Mine stone",
+   "ru": "Добудьте камень",
+   "kk": "Тас өндіріңіз"
+  },
+  {
+   "key": "quest.iron_oath.obj.return_captain",
+   "en": "Return to Captain Aldric",
+   "ru": "Вернитесь к капитану Алдрику",
+   "kk": "Капитан Алдрикке оралыңыз"
+  },
+  {
+   "key": "quest.wild_hunt.name",
+   "en": "The Wild Hunt",
+   "ru": "Дикая охота",
+   "kk": "Жабайы аңшылық"
+  },
+  {
+   "key": "quest.wild_hunt.desc",
+   "en": "Sylva asks you to hunt goblin raiders and bring wood for new bows.",
+   "ru": "Сильва просит выследить гоблинов-налётчиков и принести древесину для новых луков.",
+   "kk": "Сильва гоблин шабуылшыларын аулап, жаңа садақтарға ағаш әкелуді сұрайды."
+  },
+  {
+   "key": "quest.wild_hunt.obj.talk_ranger",
+   "en": "Talk to Sylva",
+   "ru": "Поговорите с Сильвой",
+   "kk": "Сильвамен сөйлесіңіз"
+  },
+  {
+   "key": "quest.wild_hunt.obj.defeat_raiders",
+   "en": "Hunt goblin raiders",
+   "ru": "Выследите гоблинов-налётчиков",
+   "kk": "Гоблин шабуылшыларын аулаңыз"
+  },
+  {
+   "key": "quest.wild_hunt.obj.gather_wood",
+   "en": "Gather wood",
+   "ru": "Соберите древесину",
+   "kk": "Ағаш жинаңыз"
+  },
+  {
+   "key": "quest.wild_hunt.obj.return_ranger",
+   "en": "Return to Sylva",
+   "ru": "Вернитесь к Сильве",
+   "kk": "Сильваға оралыңыз"
+  },
+  {
+   "key": "quest.main_ruins.obj.talk_scout",
+   "en": "Talk to Scout Tamsin at the ruins gate",
+   "ru": "Поговорите с разведчицей Тамсин у ворот руин",
+   "kk": "Қираңды қақпасындағы барлаушы Тамсинмен сөйлесіңіз"
+  },
+  {
+   "key": "spawn.east_quarry.name",
+   "en": "East Quarry",
+   "ru": "Восточный карьер",
+   "kk": "Шығыс карьер"
+  },
+  {
+   "key": "ui.world.map.village",
+   "en": "Oakhollow",
+   "ru": "Окхоллоу",
+   "kk": "Оакхоллоу"
+  },
+  {
+   "key": "ui.world.feedback.reward_kept",
+   "en": "Inventory full: the reward is kept for you. Free a slot and talk to any NPC.",
+   "ru": "Инвентарь полон: награда сохранена. Освободите ячейку и поговорите с любым NPC.",
+   "kk": "Қоржын толы: сый сақталды. Ұяшық босатып, кез келген NPC-мен сөйлесіңіз."
+  }
+ ]
+}
