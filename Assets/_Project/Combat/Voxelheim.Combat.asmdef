@@ -1,0 +1,16 @@
+{
+    "name": "Voxelheim.Combat",
+    "rootNamespace": "Voxelheim.Combat",
+    "references": [
+        "Voxelheim.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
