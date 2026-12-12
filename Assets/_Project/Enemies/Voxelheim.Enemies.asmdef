@@ -1,0 +1,16 @@
+{
+    "name": "Voxelheim.Enemies",
+    "rootNamespace": "Voxelheim.Enemies",
+    "references": [
+        "Voxelheim.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

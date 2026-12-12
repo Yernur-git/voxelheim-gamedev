@@ -1,0 +1,22 @@
+{
+    "name": "Voxelheim.Enemies.Editor",
+    "rootNamespace": "Voxelheim.Enemies.EditorTools",
+    "references": [
+        "Voxelheim.Core",
+        "Voxelheim.Enemies",
+        "Voxelheim.Progression",
+        "Voxelheim.Progression.Editor",
+        "Unity.AI.Navigation"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

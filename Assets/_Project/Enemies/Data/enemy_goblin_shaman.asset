@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a38d36a652ba9254983685976a30749a, type: 3}
+  m_Name: enemy_goblin_shaman
+  m_EditorClassIdentifier: Voxelheim.Enemies::Voxelheim.Enemies.EnemyDefinition
+  id: enemy.goblin_shaman
+  nameKey: enemy.goblin_shaman.name
+  descriptionKey: enemy.goblin_shaman.desc
+  defaultName: Goblin Shaman
+  maxHealth: 35
+  physicalPower: 2
+  magicPower: 8
+  defense: 2
+  moveSpeedMultiplier: 1
+  xpReward: 35
+  level: 2
+  patrolSpeed: 1.4
+  chaseSpeed: 3.4
+  patrolRadius: 4
+  patrolWaitSeconds: 2.5
+  detectRange: 11
+  loseRange: 16
+  leashRange: 20
+  attackRange: 8
+  attackBaseDamage: 6
+  attackDamageType: 1
+  attackCooldown: 2.4
+  attackHitDelay: 0.38
+  prefab: {fileID: 8987113148076264082, guid: acee250d2dd4ac74fa1425693f46b81d, type: 3}
+  despawnDelay: 2.5

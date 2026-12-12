@@ -1,0 +1,17 @@
+{"entries":[
+{"key":"enemy.goblin_raider.name","en":"Goblin Raider","ru":"Гоблин-налётчик","kk":"Гоблин-шапқыншы"},
+{"key":"enemy.goblin_raider.desc","en":"A quick, sneaky raider from the forest. Weak alone, dangerous in a pack.","ru":"Быстрый и хитрый налётчик из леса. Слаб в одиночку, опасен в стае.","kk":"Орманнан келген шапшаң әрі айлакер шапқыншы. Жалғыз әлсіз, топпен қауіпті."},
+{"key":"enemy.skeleton_guard.name","en":"Skeleton Guard","ru":"Скелет-страж","kk":"Қаңқа-күзетші"},
+{"key":"enemy.skeleton_guard.desc","en":"An armoured guardian of the ancient ruins. Slow, but hits hard and shrugs off blows.","ru":"Закованный в броню страж древних руин. Медлителен, но бьёт сильно и держит удар.","kk":"Ежелгі қирандыларды күзететін сауытты сақшы. Баяу, бірақ қатты соғады және соққыға төзімді."},
+{"key":"enemy.goblin_shaman.name","en":"Goblin Shaman","ru":"Гоблин-шаман","kk":"Гоблин-бақсы"},
+{"key":"enemy.goblin_shaman.desc","en":"A goblin mystic in a purple robe. Keeps its distance and hurls slow bolts of magic. Step aside!","ru":"Гоблин-мистик в лиловом балахоне. Держится на расстоянии и мечет медленные магические сгустки. Уходите в сторону!","kk":"Күлгін шапан киген гоблин-сиқыршы. Алыстан тұрып, баяу ұшатын сиқырлы оқтар атады. Бір жаққа ығысыңыз!"},
+{"key":"enemy.goblin_warchief.name","en":"Goblin Warchief","ru":"Гоблин-вождь","kk":"Гоблин-көсем"},
+{"key":"enemy.goblin_warchief.desc","en":"The brute who rallied the goblin bands. Wounded, it flies into a rage and leaps at its foes. Watch the ring on the ground.","ru":"Громила, собравший гоблинские банды. Раненый, впадает в ярость и прыгает на врага. Следите за кругом на земле.","kk":"Гоблин топтарын жинаған алпауыт көсем. Жараланса, құтырып, жауына секіреді. Жердегі шеңберге қараңыз."},
+{"key":"enemy.ruins_guardian.name","en":"Ruins Guardian","ru":"Страж руин","kk":"Қирандылар сақшысы"},
+{"key":"enemy.ruins_guardian.desc","en":"A stone-and-bone sentinel set by the Old Kings to watch the deep vault. It shakes the ground and calls the dead to its side.","ru":"Страж из камня и кости, которого Древние короли поставили охранять глубокое хранилище. Сотрясает землю и призывает мёртвых.","kk":"Көне патшалар терең қойманы күзетуге қойған тас пен сүйектен жаралған сақшы. Жерді сілкілеп, өлілерді көмекке шақырады."},
+{"key":"ui.enemy.mini_boss","en":"Mini-boss","ru":"Мини-босс","kk":"Шағын босс"},
+{"key":"ui.enemy.final_boss","en":"Final boss","ru":"Финальный босс","kk":"Соңғы босс"},
+{"key":"ui.enemy.boss_phase","en":"Phase {0}","ru":"Фаза {0}","kk":"{0}-кезең"},
+{"key":"ui.enemy.boss_enraged","en":"{0} is enraged!","ru":"{0} в ярости!","kk":"{0} құтырды!"},
+{"key":"ui.enemy.boss_summons","en":"{0} calls the dead!","ru":"{0} призывает мёртвых!","kk":"{0} өлілерді шақырады!"}
+]}

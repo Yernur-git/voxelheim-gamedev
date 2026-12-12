@@ -1,0 +1,26 @@
+{
+    "name": "Voxelheim.Enemies.Tests",
+    "rootNamespace": "Voxelheim.Enemies.Tests",
+    "references": [
+        "Voxelheim.Core",
+        "Voxelheim.Progression",
+        "Voxelheim.Enemies",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
