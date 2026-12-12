@@ -1,0 +1,12 @@
+{"entries":[
+{"key":"ui.mobile_controls.attack","en":"Attack","ru":"Атака","kk":"Шабуыл"},
+{"key":"ui.mobile_controls.jump","en":"Jump","ru":"Прыжок","kk":"Секіру"},
+{"key":"ui.mobile_controls.dodge","en":"Dodge","ru":"Уклон","kk":"Жалтару"},
+{"key":"ui.mobile_controls.fireball","en":"Fire","ru":"Огонь","kk":"От"},
+{"key":"ui.mobile_controls.heal","en":"Heal","ru":"Лечение","kk":"Емдеу"},
+{"key":"ui.mobile_controls.interact","en":"Use","ru":"Действие","kk":"Әрекет"},
+{"key":"spell.fireball.name","en":"Fireball","ru":"Огненный шар","kk":"От шары"},
+{"key":"spell.fireball.desc","en":"Throws a ball of fire. Costs 20 mana.","ru":"Бросает огненный шар. Стоит 20 маны.","kk":"От шарын лақтырады. 20 мана қажет."},
+{"key":"spell.heal.name","en":"Healing","ru":"Исцеление","kk":"Сауықтыру"},
+{"key":"spell.heal.desc","en":"Restores your health. Costs 30 mana.","ru":"Восстанавливает здоровье. Стоит 30 маны.","kk":"Денсаулықты қалпына келтіреді. 30 мана қажет."}
+]}
