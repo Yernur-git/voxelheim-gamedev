@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26457ee9b19093c4294afb9a7697fce3, type: 3}
+  m_Name: quest.wild_hunt
+  m_EditorClassIdentifier: Voxelheim.Quests::Voxelheim.Quests.QuestDefinition
+  id: quest.wild_hunt
+  nameKey: quest.wild_hunt.name
+  steps:
+  - stepId: talk_ranger
+    objectives:
+    - type: 0
+      targetId: npc.ranger
+      required: 1
+      textKey: quest.wild_hunt.obj.talk_ranger
+  - stepId: hunt
+    objectives:
+    - type: 2
+      targetId: enemy.goblin_raider
+      required: 3
+      textKey: quest.wild_hunt.obj.defeat_raiders
+    - type: 1
+      targetId: item.wood
+      required: 2
+      textKey: quest.wild_hunt.obj.gather_wood
+  - stepId: return_ranger
+    objectives:
+    - type: 0
+      targetId: npc.ranger
+      required: 1
+      textKey: quest.wild_hunt.obj.return_ranger
+  rewardXp: 120
+  rewardGold: 60
+  nextQuestId: quest.main_ruins
+  rewardItems:
+  - itemId: item.hunter_axe
+    quantity: 1
