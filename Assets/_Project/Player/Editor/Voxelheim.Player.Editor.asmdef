@@ -1,0 +1,22 @@
+{
+    "name": "Voxelheim.Player.Editor",
+    "rootNamespace": "Voxelheim.Player.EditorTools",
+    "references": [
+        "Voxelheim.Core",
+        "Voxelheim.Combat",
+        "Voxelheim.Player",
+        "Unity.InputSystem",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
