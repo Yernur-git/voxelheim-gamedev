@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 369c2f8f7b8b03b46b29b9da3f62bca5, type: 3}
+  m_Name: race_human
+  m_EditorClassIdentifier: Voxelheim.Progression::Voxelheim.Progression.RaceDefinition
+  id: race.human
+  nameKey: race.human.name
+  descriptionKey: race.human.desc
+  defaultName: Human
+  baseStats:
+    maxHealth: 100
+    maxMana: 100
+    physicalPower: 15
+    magicPower: 15
+    moveSpeedMultiplier: 1
+    defense: 10
+  physicalDamageBonus: 0
+  magicDamageBonus: 0
