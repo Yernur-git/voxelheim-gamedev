@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Project/Scenes/Game.unity
+    guid: a7add787b6f5fc64b8e5fbca04392c86
+  - enabled: 1
+    path: Assets/_Project/Dungeons/Scenes/Ruins_Floor1.unity
+    guid: ed4472d130864bd4e9e9fe7730226fa9
+  - enabled: 1
+    path: Assets/_Project/Dungeons/Scenes/Ruins_Floor2.unity
+    guid: dcf0ae81afa1d594399019f035190a38
+  - enabled: 1
+    path: Assets/_Project/Dungeons/Scenes/Ruins_Floor3.unity
+    guid: 54042b82cc2a4aa4a96a47a036cf63d4
+  - enabled: 1
+    path: Assets/_Project/Scenes/TestScene.unity
+    guid: 5e3ed46552d3e344bb1d37c065039edf
+  - enabled: 1
+    path: Assets/_Project/Scenes/MenuCamp.unity
+    guid: 80c6074835b3a6c4188418588348e149
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
