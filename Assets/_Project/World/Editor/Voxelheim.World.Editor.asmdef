@@ -1,0 +1,23 @@
+{
+    "name": "Voxelheim.World.Editor",
+    "rootNamespace": "Voxelheim.World.EditorTools",
+    "references": [
+        "Voxelheim.Core",
+        "Voxelheim.World",
+        "Voxelheim.Quests",
+        "Voxelheim.Dungeons",
+        "Unity.AI.Navigation",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

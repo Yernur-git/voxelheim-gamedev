@@ -1,0 +1,22 @@
+{
+    "name": "Voxelheim.MenuCamp.Editor",
+    "rootNamespace": "Voxelheim.MenuCamp.EditorTools",
+    "references": [
+        "Voxelheim.Core",
+        "Voxelheim.World",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
