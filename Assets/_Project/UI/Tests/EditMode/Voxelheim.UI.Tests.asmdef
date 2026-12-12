@@ -1,0 +1,23 @@
+{
+    "name": "Voxelheim.UI.Tests",
+    "rootNamespace": "Voxelheim.UI.Tests",
+    "references": ["Voxelheim.Core", "Voxelheim.Items", "Voxelheim.Persistence", "Voxelheim.Services", "Voxelheim.Audio", "Voxelheim.UI", "UnityEngine.UI",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

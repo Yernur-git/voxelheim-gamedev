@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 316e3348f522c40478e2ce187c444b3d, type: 3}
+  m_Name: ItemCatalog
+  m_EditorClassIdentifier: Voxelheim.Items::Voxelheim.Items.ItemCatalog
+  items:
+  - {fileID: 11400000, guid: 1366ded75769234448e0c31f2b2eccf2, type: 2}
+  - {fileID: 11400000, guid: 062c1b3e91086f2439bafa658bded4f7, type: 2}
+  - {fileID: 11400000, guid: beb32b28593f3ec4499d1718c99c46eb, type: 2}
+  - {fileID: 11400000, guid: d490197dd980244448bb4d6259f15dd4, type: 2}
+  - {fileID: 11400000, guid: f741bb595fab60246b8003562b0140bb, type: 2}
+  - {fileID: 11400000, guid: 95f0c13140d0c1048b1f1a166753668c, type: 2}
+  - {fileID: 11400000, guid: dbd2620a41c223d448d58ede7439087f, type: 2}
+  - {fileID: 11400000, guid: a378484e9b711dc40875f76e6f655ee0, type: 2}
+  - {fileID: 11400000, guid: 1c3989cf7a6544d44bbd6cc28fd42ec8, type: 2}
+  - {fileID: 11400000, guid: e390f3b25550a9747ad21cce16fd7fb9, type: 2}
+  - {fileID: 11400000, guid: 99a74db1d63042f41b0236873556c267, type: 2}

@@ -1,0 +1,14 @@
+{
+    "name": "Voxelheim.UI",
+    "rootNamespace": "Voxelheim.UI",
+    "references": ["Voxelheim.Core", "Voxelheim.Items", "Voxelheim.Persistence", "Voxelheim.Services", "Voxelheim.Audio", "UnityEngine.UI", "Unity.InputSystem"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
