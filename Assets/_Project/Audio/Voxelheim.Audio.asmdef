@@ -1,0 +1,14 @@
+{
+    "name": "Voxelheim.Audio",
+    "rootNamespace": "Voxelheim.Audio",
+    "references": ["Voxelheim.Core"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
