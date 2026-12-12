@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a38d36a652ba9254983685976a30749a, type: 3}
+  m_Name: enemy_goblin_warchief
+  m_EditorClassIdentifier: Voxelheim.Enemies::Voxelheim.Enemies.EnemyDefinition
+  id: enemy.goblin_warchief
+  nameKey: enemy.goblin_warchief.name
+  descriptionKey: enemy.goblin_warchief.desc
+  defaultName: Goblin Warchief
+  maxHealth: 260
+  physicalPower: 11
+  magicPower: 0
+  defense: 10
+  moveSpeedMultiplier: 1
+  xpReward: 150
+  level: 5
+  patrolSpeed: 1.3
+  chaseSpeed: 3.6
+  patrolRadius: 1.5
+  patrolWaitSeconds: 3
+  detectRange: 7
+  loseRange: 18
+  leashRange: 18
+  attackRange: 2.1
+  attackBaseDamage: 10
+  attackDamageType: 0
+  attackCooldown: 1.6
+  attackHitDelay: 0.38
+  prefab: {fileID: 7989064260861680557, guid: 04cc179a249b8b34f9cc799df8914ba5, type: 3}
+  despawnDelay: 3

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a38d36a652ba9254983685976a30749a, type: 3}
+  m_Name: enemy_goblin_raider
+  m_EditorClassIdentifier: Voxelheim.Enemies::Voxelheim.Enemies.EnemyDefinition
+  id: enemy.goblin_raider
+  nameKey: enemy.goblin_raider.name
+  descriptionKey: enemy.goblin_raider.desc
+  defaultName: Goblin Raider
+  maxHealth: 40
+  physicalPower: 6
+  magicPower: 0
+  defense: 3
+  moveSpeedMultiplier: 1
+  xpReward: 25
+  level: 1
+  patrolSpeed: 1.6
+  chaseSpeed: 4.2
+  patrolRadius: 5
+  patrolWaitSeconds: 2
+  detectRange: 9
+  loseRange: 14
+  leashRange: 22
+  attackRange: 1.3
+  attackBaseDamage: 4
+  attackDamageType: 0
+  attackCooldown: 1
+  attackHitDelay: 0.38
+  prefab: {fileID: 6211509349554148883, guid: a2b09417629158345b680c88e5ad6dca, type: 3}
+  despawnDelay: 2.5

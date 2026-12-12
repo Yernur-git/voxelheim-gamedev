@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a38d36a652ba9254983685976a30749a, type: 3}
+  m_Name: enemy_skeleton_guard
+  m_EditorClassIdentifier: Voxelheim.Enemies::Voxelheim.Enemies.EnemyDefinition
+  id: enemy.skeleton_guard
+  nameKey: enemy.skeleton_guard.name
+  descriptionKey: enemy.skeleton_guard.desc
+  defaultName: Skeleton Guard
+  maxHealth: 90
+  physicalPower: 10
+  magicPower: 0
+  defense: 20
+  moveSpeedMultiplier: 1
+  xpReward: 45
+  level: 3
+  patrolSpeed: 1.1
+  chaseSpeed: 2.4
+  patrolRadius: 4
+  patrolWaitSeconds: 3
+  detectRange: 8
+  loseRange: 12
+  leashRange: 16
+  attackRange: 1.8
+  attackBaseDamage: 8
+  attackDamageType: 0
+  attackCooldown: 1.8
+  attackHitDelay: 0.54
+  prefab: {fileID: 6583978102760180975, guid: 3400e7b3929a31d4db4d6bdaaa711b53, type: 3}
+  despawnDelay: 3

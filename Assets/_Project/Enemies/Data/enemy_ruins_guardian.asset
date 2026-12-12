@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a38d36a652ba9254983685976a30749a, type: 3}
+  m_Name: enemy_ruins_guardian
+  m_EditorClassIdentifier: Voxelheim.Enemies::Voxelheim.Enemies.EnemyDefinition
+  id: enemy.ruins_guardian
+  nameKey: enemy.ruins_guardian.name
+  descriptionKey: enemy.ruins_guardian.desc
+  defaultName: Ruins Guardian
+  maxHealth: 520
+  physicalPower: 12
+  magicPower: 0
+  defense: 18
+  moveSpeedMultiplier: 1
+  xpReward: 400
+  level: 8
+  patrolSpeed: 1
+  chaseSpeed: 2.3
+  patrolRadius: 1.5
+  patrolWaitSeconds: 3
+  detectRange: 8
+  loseRange: 20
+  leashRange: 20
+  attackRange: 3
+  attackBaseDamage: 14
+  attackDamageType: 0
+  attackCooldown: 2.4
+  attackHitDelay: 0.54
+  prefab: {fileID: 2893866957725995986, guid: 6c7f5dafddf2cdd4cb22899c32781e06, type: 3}
+  despawnDelay: 3.5
