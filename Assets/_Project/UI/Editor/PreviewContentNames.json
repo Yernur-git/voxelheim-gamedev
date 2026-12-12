@@ -1,0 +1,12 @@
+{"entries":[
+{"key":"race.human.name","en":"Human","ru":"Человек","kk":"Адам"},
+{"key":"race.human.desc","en":"Balanced in body and mind: steady health, mana and defense.","ru":"Сбалансированы телом и разумом: ровные здоровье, мана и защита.","kk":"Тәні мен ақылы теңгерімді: денсаулығы, манасы және қорғанысы бірқалыпты."},
+{"key":"race.elf.name","en":"Elf","ru":"Эльф","kk":"Эльф"},
+{"key":"race.elf.desc","en":"Swift and gifted in magic, but fragile in close combat.","ru":"Быстрые и одарённые в магии, но хрупкие в ближнем бою.","kk":"Жылдам әрі сиқырға дарынды, бірақ жақын шайқаста осал."},
+{"key":"race.orc.name","en":"Orc","ru":"Орк","kk":"Орк"},
+{"key":"race.orc.desc","en":"Tough and strong with thick hide, slow and weak in magic.","ru":"Выносливые и сильные, с толстой кожей; медлительны и слабы в магии.","kk":"Төзімді әрі күшті, терісі қалың; баяу және сиқырда әлсіз."},
+{"key":"faction.iron_order.name","en":"Iron Order","ru":"Железный орден","kk":"Темір орден"},
+{"key":"faction.iron_order.desc","en":"Knights of the village wall. +15% defence.","ru":"Рыцари городской стены. +15% к защите.","kk":"Ауыл қамалының рыцарьлары. Қорғаныс +15%."},
+{"key":"faction.wildborn.name","en":"Wildborn","ru":"Дикорождённые","kk":"Жабайы ұрпақ"},
+{"key":"faction.wildborn.desc","en":"Rangers of the forest. +15% damage.","ru":"Следопыты леса. +15% к урону.","kk":"Орман іздеушілері. Шабуыл күші +15%."}
+]}
