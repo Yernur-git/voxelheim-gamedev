@@ -1,0 +1,34 @@
+{
+    "name": "Voxelheim.Integration.Editor",
+    "rootNamespace": "Voxelheim.Integration.EditorTools",
+    "references": [
+        "Voxelheim.Core",
+        "Voxelheim.Audio",
+        "Voxelheim.Items",
+        "Voxelheim.Persistence",
+        "Voxelheim.Services",
+        "Voxelheim.UI",
+        "Voxelheim.World",
+        "Voxelheim.Quests",
+        "Voxelheim.Dungeons",
+        "Voxelheim.Enemies",
+        "Voxelheim.Progression",
+        "Voxelheim.Combat",
+        "Voxelheim.Player",
+        "Voxelheim.ArtDirection",
+        "Voxelheim.ArtDirection.Editor",
+        "Unity.InputSystem",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
