@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26457ee9b19093c4294afb9a7697fce3, type: 3}
+  m_Name: quest.iron_oath
+  m_EditorClassIdentifier: Voxelheim.Quests::Voxelheim.Quests.QuestDefinition
+  id: quest.iron_oath
+  nameKey: quest.iron_oath.name
+  steps:
+  - stepId: talk_captain
+    objectives:
+    - type: 0
+      targetId: npc.captain
+      required: 1
+      textKey: quest.iron_oath.obj.talk_captain
+  - stepId: forge_materials
+    objectives:
+    - type: 1
+      targetId: item.iron_ore
+      required: 3
+      textKey: quest.iron_oath.obj.gather_iron
+    - type: 1
+      targetId: item.stone
+      required: 2
+      textKey: quest.iron_oath.obj.gather_stone
+  - stepId: return_captain
+    objectives:
+    - type: 0
+      targetId: npc.captain
+      required: 1
+      textKey: quest.iron_oath.obj.return_captain
+  rewardXp: 120
+  rewardGold: 60
+  nextQuestId: quest.main_ruins
+  rewardItems:
+  - itemId: item.knight_sword
+    quantity: 1

@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26457ee9b19093c4294afb9a7697fce3, type: 3}
+  m_Name: quest.main_ruins
+  m_EditorClassIdentifier: Voxelheim.Quests::Voxelheim.Quests.QuestDefinition
+  id: quest.main_ruins
+  nameKey: quest.main_ruins.name
+  steps:
+  - stepId: talk_scout
+    objectives:
+    - type: 0
+      targetId: npc.scout
+      required: 1
+      textKey: quest.main_ruins.obj.talk_scout
+  - stepId: clear_ruins_1
+    objectives:
+    - type: 4
+      targetId: floor.ruins_1
+      required: 1
+      textKey: quest.main_ruins.obj.clear_ruins_1
+  - stepId: clear_ruins_2
+    objectives:
+    - type: 4
+      targetId: floor.ruins_2
+      required: 1
+      textKey: quest.main_ruins.obj.clear_ruins_2
+  - stepId: clear_ruins_3
+    objectives:
+    - type: 4
+      targetId: floor.ruins_3
+      required: 1
+      textKey: quest.main_ruins.obj.clear_ruins_3
+  rewardXp: 300
+  rewardGold: 150
+  nextQuestId: 
+  rewardItems: []
