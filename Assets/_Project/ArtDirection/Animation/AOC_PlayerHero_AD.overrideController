@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: AOC_PlayerHero_AD
+  m_Controller: {fileID: 9100000, guid: b5ee34b356cabc94f84353773d8b3a27, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -4341576012417719440, guid: 55de7f73265af84409c8b97cf7fb4608, type: 3}
+    m_OverrideClip: {fileID: -4341576012417719440, guid: b94ae40a6dbe33e4281ccb0da1b75c7f, type: 3}
+  - m_OriginalClip: {fileID: 7488272434946774848, guid: 55de7f73265af84409c8b97cf7fb4608, type: 3}
+    m_OverrideClip: {fileID: 7488272434946774848, guid: b94ae40a6dbe33e4281ccb0da1b75c7f, type: 3}
+  - m_OriginalClip: {fileID: -8234980033701393708, guid: 55de7f73265af84409c8b97cf7fb4608, type: 3}
+    m_OverrideClip: {fileID: -8234980033701393708, guid: b94ae40a6dbe33e4281ccb0da1b75c7f, type: 3}
+  - m_OriginalClip: {fileID: 4054719796893258752, guid: 55de7f73265af84409c8b97cf7fb4608, type: 3}
+    m_OverrideClip: {fileID: 4054719796893258752, guid: b94ae40a6dbe33e4281ccb0da1b75c7f, type: 3}
+  - m_OriginalClip: {fileID: -2570449726275222159, guid: 55de7f73265af84409c8b97cf7fb4608, type: 3}
+    m_OverrideClip: {fileID: -2570449726275222159, guid: b94ae40a6dbe33e4281ccb0da1b75c7f, type: 3}
+  - m_OriginalClip: {fileID: -1668238408952033075, guid: 55de7f73265af84409c8b97cf7fb4608, type: 3}
+    m_OverrideClip: {fileID: -1668238408952033075, guid: b94ae40a6dbe33e4281ccb0da1b75c7f, type: 3}
+  - m_OriginalClip: {fileID: -895408692604300354, guid: 55de7f73265af84409c8b97cf7fb4608, type: 3}
+    m_OverrideClip: {fileID: -895408692604300354, guid: b94ae40a6dbe33e4281ccb0da1b75c7f, type: 3}
+  - m_OriginalClip: {fileID: 7179380908672845007, guid: 55de7f73265af84409c8b97cf7fb4608, type: 3}
+    m_OverrideClip: {fileID: 7179380908672845007, guid: b94ae40a6dbe33e4281ccb0da1b75c7f, type: 3}

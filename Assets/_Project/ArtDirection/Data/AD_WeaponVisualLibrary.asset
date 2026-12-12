@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f36f93a42afda96428a8dea6555a312b, type: 3}
+  m_Name: AD_WeaponVisualLibrary
+  m_EditorClassIdentifier: Voxelheim.Player::Voxelheim.Player.WeaponVisualLibrary
+  entries:
+  - itemId: item.sword
+    prefab: {fileID: 919132149155446097, guid: 4e76e6782fd38bf4eb294396eaae253e, type: 3}
+    localPosition: {x: 0, y: 0, z: 0}
+    localEulerAngles: {x: 0, y: 0, z: 0}
+    family: 
+    scale: 1
+    material: {fileID: 0}
+  - itemId: item.axe
+    prefab: {fileID: 919132149155446097, guid: 1fcd8cf1587121143b01d9c17b30fdb8, type: 3}
+    localPosition: {x: 0, y: 0, z: 0}
+    localEulerAngles: {x: 0, y: 0, z: 0}
+    family: 
+    scale: 1
+    material: {fileID: 0}
+  - itemId: item.staff
+    prefab: {fileID: 919132149155446097, guid: 4b11342b829a01f419ac25703a75c759, type: 3}
+    localPosition: {x: 0, y: 0, z: 0}
+    localEulerAngles: {x: 0, y: 0, z: -90}
+    family: 
+    scale: 1
+    material: {fileID: 0}
+  - itemId: item.knight_sword
+    prefab: {fileID: 919132149155446097, guid: 4e76e6782fd38bf4eb294396eaae253e, type: 3}
+    localPosition: {x: 0, y: 0, z: 0}
+    localEulerAngles: {x: 0, y: 0, z: 0}
+    family: item.sword
+    scale: 1.15
+    material: {fileID: 0}
+  - itemId: item.hunter_axe
+    prefab: {fileID: 919132149155446097, guid: 1fcd8cf1587121143b01d9c17b30fdb8, type: 3}
+    localPosition: {x: 0, y: 0, z: 0}
+    localEulerAngles: {x: 0, y: 0, z: 0}
+    family: item.axe
+    scale: 1.06
+    material: {fileID: 0}
+  - itemId: item.rune_staff
+    prefab: {fileID: 919132149155446097, guid: 4b11342b829a01f419ac25703a75c759, type: 3}
+    localPosition: {x: 0, y: 0, z: 0}
+    localEulerAngles: {x: 0, y: 0, z: -90}
+    family: item.staff
+    scale: 1.05
+    material: {fileID: 2100000, guid: 46bf287f81ac73847906026ed669d7b6, type: 2}
