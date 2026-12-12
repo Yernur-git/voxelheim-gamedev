@@ -1,0 +1,50 @@
+{
+    "version": 1,
+    "savedAtUtc": "2026-12-08T10:30:00.0000000Z",
+    "character": {
+        "raceId": "race.elf",
+        "level": 3,
+        "xp": 70
+    },
+    "inventory": {
+        "gold": 125,
+        "items": [
+            {
+                "itemId": "item.wood",
+                "quantity": 24
+            },
+            {
+                "itemId": "item.potion_health",
+                "quantity": 2
+            }
+        ],
+        "equippedWeaponId": "item.staff"
+    },
+    "world": {
+        "factionId": "faction.wildborn",
+        "quests": [
+            {
+                "questId": "quest.main_village_threat",
+                "stage": 1,
+                "progress": 2,
+                "completed": false
+            }
+        ],
+        "highestClearedFloorId": "",
+        "checkpointId": "checkpoint.ruins_entrance",
+        "gameCompleted": false
+    },
+    "player": {
+        "health": 64.0,
+        "mana": 22.0,
+        "spawnPointId": "spawn.village_square",
+        "hasPosition": true,
+        "position": {
+            "x": 12.5,
+            "y": 1.0,
+            "z": -4.0
+        },
+        "yaw": 90.0
+    },
+    "flags": []
+}

@@ -1,0 +1,16 @@
+{
+    "name": "Voxelheim.Audio.Editor",
+    "rootNamespace": "Voxelheim.Audio.EditorTools",
+    "references": ["Voxelheim.Core", "Voxelheim.Audio"],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

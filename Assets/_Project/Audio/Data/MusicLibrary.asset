@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c613a1a9214b5f499e8f03f1ec393ef, type: 3}
+  m_Name: MusicLibrary
+  m_EditorClassIdentifier: Voxelheim.Audio::Voxelheim.Audio.MusicLibrary
+  music:
+  - key: music.menu
+    clip: {fileID: 8300000, guid: f5a62ebc89ec55049a5a41ff727c2fd5, type: 3}
+    volume: 0.8
+    loop: 1
+  - key: music.village
+    clip: {fileID: 8300000, guid: c5bc9df3dd2c3f0498dc2b871dc20b18, type: 3}
+    volume: 0.72
+    loop: 1
+  - key: music.overworld
+    clip: {fileID: 8300000, guid: 93bc7cbf2335bb84da2fffaaa4047cfd, type: 3}
+    volume: 0.72
+    loop: 1
+  - key: music.dungeon
+    clip: {fileID: 8300000, guid: b7736ead621e42b41a92298c4bc7e48a, type: 3}
+    volume: 0.75
+    loop: 1
+  - key: music.boss
+    clip: {fileID: 8300000, guid: 5ecb1deeb67b0db43a5d288d62ab03ab, type: 3}
+    volume: 0.8
+    loop: 1
+  - key: music.victory
+    clip: {fileID: 8300000, guid: 9a862bf7c20d4a3408d2e8c3e9a19c08, type: 3}
+    volume: 0.85
+    loop: 0
+  ambience:
+  - key: amb.menu
+    clip: {fileID: 8300000, guid: 792610e0f9a5aea4591317a69c0acce9, type: 3}
+    volume: 0.3
+    loop: 1
+  - key: amb.village
+    clip: {fileID: 8300000, guid: a9ea0a5f8fead844c9b7a4543846ffee, type: 3}
+    volume: 0.85
+    loop: 1
+  - key: amb.overworld
+    clip: {fileID: 8300000, guid: 792610e0f9a5aea4591317a69c0acce9, type: 3}
+    volume: 0.85
+    loop: 1
+  - key: amb.dungeon
+    clip: {fileID: 8300000, guid: c0ef1da69710a774e88b114af5bf7875, type: 3}
+    volume: 0.95
+    loop: 1
