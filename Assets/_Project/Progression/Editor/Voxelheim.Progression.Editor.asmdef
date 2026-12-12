@@ -1,0 +1,19 @@
+{
+    "name": "Voxelheim.Progression.Editor",
+    "rootNamespace": "Voxelheim.Progression.EditorTools",
+    "references": [
+        "Voxelheim.Core",
+        "Voxelheim.Progression"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
